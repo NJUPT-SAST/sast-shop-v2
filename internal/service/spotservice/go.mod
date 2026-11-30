@@ -3,14 +3,14 @@ module github.com/NJUPT-SAST/sast-shop-v2/internal/services/spotservice
 go 1.26.11
 
 require (
-	buf.build/gen/go/sast/sast-shop-v2/connectrpc/go v1.20.0-20260729122644-8226c83aee9b.1
-	buf.build/gen/go/sast/sast-shop-v2/protocolbuffers/go v1.36.12-20260803135432-3e26db0084c4.2
+	buf.build/gen/go/sast/sast-shop-v2/connectrpc/go v1.21.1-20261128142019-49979cfd1bfc.1
+	buf.build/gen/go/sast/sast-shop-v2/protocolbuffers/go v1.36.12-20261128142019-49979cfd1bfc.2
 	connectrpc.com/connect v1.21.1
 	github.com/NJUPT-SAST/sast-shop-v2/internal/pkg v0.0.0
 	github.com/labstack/echo/v5 v5.4.7
 	github.com/rs/zerolog v1.35.1
-	github.com/uptrace/bun v1.2.18
-	github.com/uptrace/bun/dialect/pgdialect v1.2.18
+	github.com/uptrace/bun v1.3.0
+	github.com/uptrace/bun/dialect/pgdialect v1.3.0
 	google.golang.org/protobuf v1.36.12
 )
 
